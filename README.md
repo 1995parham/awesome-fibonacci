@@ -124,3 +124,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the longer version.
 ## License
 
 [GPL-3.0](LICENSE) © Parham Alvani
+
+## Contributors
+
+- @h3n1x0s
